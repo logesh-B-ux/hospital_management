@@ -1,0 +1,50 @@
+{
+  "doctors": [
+    {
+      "name": "Dr Saravanan",
+      "specialization": "Orthopedic",
+      "experience": "6 years",
+      "phone": "9952576072",
+      "available": "Wednesday",
+      "timing": "9:00 am to 1:00 pm",
+      "id": "ae9c"
+    },
+    {
+      "id": "9485",
+      "name": "Dr Kumar",
+      "specialization": "Cardiologist",
+      "experience": "8 years",
+      "phone": "8087652341",
+      "available": "Thursday,Friday",
+      "timing": "1:00 pm to 6:00 pm"
+    },
+    {
+      "id": "0163",
+      "name": "Dr Priya",
+      "specialization": "Neurologist",
+      "experience": "5 years",
+      "phone": "7421241041",
+      "available": "All days",
+      "timing": "9:00 am to 9:00 pm"
+    },
+    {
+      "id": "f014",
+      "name": "Dr Arjun",
+      "specialization": "Pediatrician",
+      "experience": "7 years",
+      "phone": "9600861460",
+      "available": "All Days",
+      "timing": "9:00 am to 9:00 pm"
+    },
+    {
+      "id": "1e31",
+      "name": "Dr Harish",
+      "specialization": "Dentist",
+      "experience": "4 years",
+      "phone": "9944212410",
+      "available": "All Days",
+      "timing": "1:00 pm to 6:00 pm"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

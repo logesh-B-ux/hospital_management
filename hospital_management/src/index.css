@@ -1,0 +1,264 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #47a3f4, #04ebf7);
+}
+
+.card {
+  background-color: white;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  width: 400px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card h1 {
+  margin-bottom: 20px;
+  color: rgb(49, 67, 74);
+}
+
+.card p {
+  margin-bottom: 20px;
+  color: gray;
+}
+
+.hbutton {
+  padding: 10px 20px;
+  border: none;
+  background-color: rgb(70, 201, 252);
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.hbutton:hover {
+  background-color:rgb(3, 119, 165);
+}
+
+.nav{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.nav:focus{
+  padding: 10px;
+  background-color: rgb(252, 124, 69);
+  border-radius: 8px;
+}
+.whole{
+    background-color:rgb(99, 99, 216) ;
+    padding: 10px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.get{
+    text-decoration: none;
+    color: white;
+}
+table{
+  width: 90%;
+  margin: 30px;
+  border-collapse: collapse;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.theading{
+  background-color: darkblue;
+  color: white;
+}
+
+th{
+  padding: 12px;
+  text-align: left;
+}
+td{
+  padding: 10px;
+  border-radius: 1px solid ;
+}
+tbody tr:hover{
+  background-color: lightgreen;
+}
+
+.appointform{
+  display: flex;
+  gap: 20px;
+}
+
+.appointform input{
+  width: 190px;
+  height: 30px;
+  border-radius: 8px;
+}
+.appointform input:hover{
+  border-color: red;
+}
+
+.phone{
+  width: 190px;
+  height: 30px;
+  border-radius: 8px;
+}
+.add{
+  width: 100px;
+  height: 30px;
+  background-color: lightgreen;
+  border-radius: 8px;
+  border: none;
+}
+
+.edit{
+  width: 100px;
+  height: 30px;
+  background-color: rgb(86, 195, 237);
+  border-radius: 8px;
+  border: none;
+  margin-right: 20px;
+}
+
+.delete{
+  width: 100px;
+  height: 30px;
+  background-color: red;
+  border-radius: 8px;
+  border: none;
+}
+
+.tab{
+  background-color: blue;
+  color: white;
+}
+
+.pathead{
+  background-color: blue;
+  color: white;
+}
+.patdetail{
+  text-align: center;
+}
+
+.addpat{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+.patinput{
+  width: 280px;
+  height: 40px;
+}
+.gender{
+  width: 280px;
+  height: 40px;
+}
+.patbutton{
+  width: 100px;
+  height: 30px;
+  margin-top: 10px;
+  background-color: rgb(5, 182, 252);
+  color: white;
+  border-radius: 16px;
+}
+label{
+  text-align: start;
+}
+.searchbutt{
+  width: 280px;
+  height: 40px;
+  margin-left: 34px;
+}
+.sphone{
+  width: 100px;
+  height: 40px;
+  margin-top: 10px;
+  background-color: rgb(5, 182, 252);
+  color: white;
+  border-radius: 6px;
+  margin-left: 10px;
+  font-weight: bold;
+  font-size: large;
+}
+.delpat{
+  width: 60px;
+  height: 30px;
+  background-color:red;
+  margin-left: 10px;
+  border-radius: 6px;
+  color: white;
+}
+.editpat{
+  width: 60px;
+  height: 30px;
+  background-color:#47a3f4;
+  border-radius: 6px;
+  color: white;
+}
+.dochead{
+  background-color: blue;
+  color: white;
+}
+.doctorform{
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+  width: 280px;
+  height: 30px;
+  margin-left: 60px;
+
+}
+.docthead{
+  margin-left: 60px;
+}
+.up{
+  margin-left: 60px;
+  background-color: #47a3f4;
+  color: white;
+  border-radius: 6px;
+  height: 30px;
+  width: 100px;
+}
+.doc{
+  background-color: #47a3f4;
+  color: white;
+  border-radius: 6px;
+  height: 26px;
+  width: 80px;
+}
+.doct{
+  background-color: red;
+  color: white;
+  border-radius: 6px;
+  height: 26px;
+  width: 80px;
+  margin-left: 10px;
+}
+.nameapp{
+  width: 240px;
+  height: 30px;
+  gap: 10px;
+  margin-left: 20px;
+}
+.upadd{
+  width: 100px;
+  height: 30px;
+  background-color: #04ebf7;
+  color: white;
+  border-radius: 6px;
+  margin-left: 20px;
+}
+.apptable{
+  background-color: blue;
+  color: white;
+}
